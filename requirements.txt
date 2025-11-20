@@ -1,0 +1,10 @@
+streamlit
+python-pptx
+python-dotenv
+openai
+pydantic
+requests
+streamlit
+pydantic
+requests
+python-dotenv
